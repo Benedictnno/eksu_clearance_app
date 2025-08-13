@@ -1,0 +1,104 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EKSU Digital Clearance System</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <style>
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            color: var(--muted);
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.1rem;
+        }
+        .section {
+            margin: 50px 0;
+        }
+        .section h2 {
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        .benefits, .guidelines {
+            display: grid;
+            gap: 20px;
+        }
+        .benefit-card, .guide-card {
+            background: var(--panel);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #202544;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <strong>EKSU Clearance System</strong>
+        <span class="spacer"></span>
+        <a href="login.php" class="btn primary">Student Login</a>
+        <a href="officer/login.php" class="btn">Officer Login</a>
+        <a href="admin/login.php" class="btn">Admin Login</a>
+    </nav>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>Welcome to EKSU Digital Clearance</h1>
+            <p>
+                The hassle-free way to complete your student clearance process online.
+                Track your progress, submit documents, and get approvals all from one place.
+            </p>
+        </div>
+
+        <!-- How to Use Section -->
+        <div class="section">
+            <h2>How to Use</h2>
+            <div class="guidelines grid cols-3">
+                <div class="guide-card">
+                    <h3>1. Login</h3>
+                    <p>Students log in with their Matric Number and Last Name. Officers and Admins use their assigned credentials.</p>
+                </div>
+                <div class="guide-card">
+                    <h3>2. Upload Documents</h3>
+                    <p>Submit the required receipts or documents for each clearance step directly on your dashboard.</p>
+                </div>
+                <div class="guide-card">
+                    <h3>3. Track Approval</h3>
+                    <p>Monitor the status of each step — Approved, Pending, or Rejected in real time.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="section">
+            <h2>Why Use EKSU Digital Clearance?</h2>
+            <div class="benefits grid cols-3">
+                <div class="benefit-card">
+                    <h3>Convenient</h3>
+                    <p>Complete your clearance anytime, anywhere no more physical queues or repeated visits.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Transparent</h3>
+                    <p>Track your progress and view officer feedback at every stage for better clarity.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Faster Process</h3>
+                    <p>Streamlined submission and approval workflow helps you finish clearance in record time.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © <?php echo date('Y'); ?> EKSU Clearance System — All Rights Reserved
+    </footer>
+</body>
+</html>
