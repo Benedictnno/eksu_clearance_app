@@ -10,7 +10,7 @@ $dept   = trim($_POST['department'] ?? '');
 // If required fields missing, go back to login
 if ($matric === '' || $last === '') {
     redirect('../login.php'); // was /login.php
-}
+} 
 
 global $mysqli;
 

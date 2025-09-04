@@ -1,6 +1,6 @@
 :root {
-    --bg: #0f1221;
-    --panel: #161a31;
+    --bg: #981B1B;
+    --panel: #981B1B;
     --muted: #9aa4b2;
     --pri: #6c8cff;
     --ok: #38b000;
@@ -26,17 +26,18 @@ a {
 }
 
 .container {
+    background-color: #981B1B;
     max-width: 1050px;
     margin: 0 auto;
     padding: 16px;
 }
 
-.nav {
-    display: flex;
+nav {
+    /* display:flex; */
     gap: 12px;
     align-items: center;
     padding: 12px 16px;
-    background: #0b0e1a;
+    background: #981B1B;
     border-bottom: 1px solid #202544;
 }
 
@@ -131,7 +132,7 @@ select,
 textarea {
     width: 100%;
     padding: 10px 12px;
-    background: #0f132c;
+    background: #981B1B;
     color: #dfe3ff;
     border: 1px solid #2a315a;
     border-radius: 10px;

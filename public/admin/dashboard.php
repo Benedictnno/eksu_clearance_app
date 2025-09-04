@@ -5,7 +5,7 @@
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <title>Admin Dashboard</title>
     <!-- Fixed: relative CSS path -->
-    <link rel='stylesheet' href='../assets/style.css'>
+    <link rel='stylesheet' href='../assets/style2.css'>
 </head>
 <body>
 <?php

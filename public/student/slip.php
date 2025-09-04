@@ -240,9 +240,9 @@ $departmentMap = [
 <div class='form-container'>
     <div class='header'>
         <div style='display: flex; align-items: center; justify-content: space-between;'>
-            <div style='width: 60px; height: 60px; border: 2px solid #000; display: flex; align-items: center; justify-content: center;'>
-                <span style='font-size: 12px; font-weight: bold;'>EKSU<br>LOGO</span>
-            </div>
+            <!-- <div style='width: 60px; height: 60px; border: 2px solid #000; display: flex; align-items: center; justify-content: center;'> -->
+               <image src="../assets/eksulogo.png" width="200px" height="100px" alt="logo"/> 
+            <!-- </div> -->
             <div style='flex: 1; text-align: center;'>
                 <h1 class='university-name'>EKITI STATE UNIVERSITY, ADO-EKITI</h1>
                 <div class='registry'>REGISTRY</div>
@@ -278,7 +278,7 @@ $departmentMap = [
             <div style='flex: 1;'>
                 <span class='info-label'>FACULTY:</span>
                 <span style='border-bottom: 1px solid #000; margin-left: 10px; padding-left: 5px; display: inline-block; width: 150px;'>
-                    <?php echo e($me['faculty'] ?? 'N/A'); ?>
+                    <?php echo e($me['faculty'] ?? 'SCIENCE'); ?>
                 </span>
             </div>
         </div>
@@ -374,7 +374,10 @@ $departmentMap = [
                 </td>
                 <td class='checkbox-col'>
                     <div class='checkbox <?php echo $step['approved'] ? 'checked' : ''; ?>'></div>
-                    <div class='checkbox'></div>
+                    <p><?php echo $step['approved'] ? 'CLEARED' : 'NOT CLEARED'; ?></p>
+                    <!-- <div class='checkbox'></div> -->
+                   
+
                 </td>
                 <td class='signature-col'>
                     <?php if ($step['approved']): ?>

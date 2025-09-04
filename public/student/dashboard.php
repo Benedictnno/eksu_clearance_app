@@ -33,14 +33,16 @@ foreach ($rows as $r) {
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <title>Student Dashboard</title>
     <!-- Fixed: relative path to assets -->
-    <link rel='stylesheet' href='../assets/style.css'>
+    <link rel='stylesheet' href="../assets/style2.css">
 </head>
 <body>
     <nav class='nav'>
-        <strong> <a href="../index.html">EKSU Clearance</a></strong><span class='spacer'></span>
-        <!-- Fixed: relative navigation links -->
-        <a href='dashboard.php'>Dashboard</a>
-        <a href='slip.php'>Final Slip</a>
+        <a href="../index.html">
+            <img src="../assets/eksulogo.png" alt="EKSU Logo" style="height: 40px; width: auto;"/>
+        </a>
+        <span class='spacer'></span>
+        <a href='dashboard.php' class="btn secondary">Dashboard</a>
+        <a href='slip.php' class="btn secondary">Final Slip</a>
         <a class='btn' href='../logout.php'>Logout</a>
     </nav>
 
